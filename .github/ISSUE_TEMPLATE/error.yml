@@ -1,0 +1,29 @@
+name: Error
+description: Algo no funciona como debería
+labels: ["bug"]
+body:
+  - type: textarea
+    id: que-paso
+    attributes:
+      label: Qué pasó
+      description: Qué esperabas y qué ocurrió en realidad.
+    validations:
+      required: true
+  - type: textarea
+    id: comando
+    attributes:
+      label: Comando que corriste
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: salida
+    attributes:
+      label: Salida de la terminal
+      description: Quita correos reales y datos personales antes de pegar.
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: Versión de Python y sistema
+      placeholder: "Python 3.14, Windows 11"

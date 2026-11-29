@@ -1,0 +1,14 @@
+name: Idea
+description: Una mejora o función nueva
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Qué te gustaría que hiciera
+    validations:
+      required: true
+  - type: textarea
+    id: uso
+    attributes:
+      label: Para qué lo usarías

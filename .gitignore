@@ -1,0 +1,21 @@
+__pycache__/
+.venv/
+.idea/
+.vscode/
+
+# Nunca subir credenciales, tokens, registros ni logs
+credenciales/*
+!credenciales/.gitkeep
+registro/*
+!registro/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# Datos reales (el ejemplo sí se sube)
+datos/*
+!datos/ejemplo.csv
+
+# Atajos personales de Windows
+enviar_prueba.bat
+subir_a_github.bat
+!datos/ejemplo_cotizacion.csv

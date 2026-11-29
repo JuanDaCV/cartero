@@ -1,0 +1,10 @@
+Cartero
+Copyright 2026 Juan David Carabali Velasco
+
+Este proyecto parte de py-correo-automatizado
+(https://github.com/paupradel/py-correo-automatizado),
+Copyright 2023 Paulina Pradel, licenciado bajo Apache License 2.0.
+
+Cambios principales respecto al original: autenticación con google-auth-oauthlib,
+plantillas HTML externas, modo simulación, registro de envíos, validación de
+columnas y correos, adjuntos, copia (CC), borradores y reintentos.
